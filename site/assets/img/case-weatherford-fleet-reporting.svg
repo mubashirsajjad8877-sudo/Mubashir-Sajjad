@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+<rect width="800" height="500" fill="#f4f6f9"/><rect width="800" height="82" fill="#0b1f3f"/><rect x="0" y="82" width="13" height="418" fill="#ad8b50"/>
+<text x="48" y="37" fill="#d7c08e" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">SFS · PORTFOLIO WORK SAMPLE</text>
+<text x="48" y="63" fill="#ffffff" font-family="Arial,sans-serif" font-size="13">DEMONSTRATION VISUAL · NOT A COMPANY SCREENSHOT</text>
+<rect x="48" y="115" width="704" height="74" rx="8" fill="#ffffff" stroke="#d9dee7"/>
+<text x="72" y="145" fill="#0b1f3f" font-family="Arial,sans-serif" font-size="22" font-weight="700">Dedicated Fleet Monitoring &amp; Weatherford Operations Reporting</text>
+<text x="72" y="170" fill="#667085" font-family="Arial,sans-serif" font-size="14">DOCUMENT / HOLDER / VALIDITY</text>
+<rect x="48" y="215" width="704" height="48" rx="5" fill="#0b1f3f"/>
+<text x="70" y="245" fill="#ffffff" font-family="Arial,sans-serif" font-size="14" font-weight="700">RECORD</text><text x="300" y="245" fill="#ffffff" font-family="Arial,sans-serif" font-size="14" font-weight="700">CURRENT STATUS</text><text x="570" y="245" fill="#ffffff" font-family="Arial,sans-serif" font-size="14" font-weight="700">FOLLOW-UP</text>
+<g fill="#ffffff" stroke="#d9dee7"><rect x="48" y="263" width="704" height="52"/><rect x="48" y="315" width="704" height="52"/><rect x="48" y="367" width="704" height="52"/></g>
+<g fill="#344054" font-family="Arial,sans-serif" font-size="16"><text x="70" y="295">Sample entry 01</text><text x="300" y="295">Update recorded</text><text x="570" y="295">Review next action</text><text x="70" y="347">Sample entry 02</text><text x="300" y="347">In progress</text><text x="570" y="347">Pending confirmation</text><text x="70" y="399">Sample entry 03</text><text x="300" y="399">For review</text><text x="570" y="399">Follow-up required</text></g>
+<text x="48" y="466" fill="#667085" font-family="Arial,sans-serif" font-size="14">Synthetic sample layout · Actual records are not displayed</text></svg>

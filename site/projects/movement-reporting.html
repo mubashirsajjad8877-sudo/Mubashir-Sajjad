@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vehicle Movement and Status Reporting | Mubashir Sajjad</title>
+<meta name="description" content="One daily record of each trip from departure to arrival. Sample work with invented data.">
+
+<meta name="theme-color" content="#0b1f3f">
+<meta property="og:type" content="profile"><meta property="og:title" content="Vehicle Movement and Status Reporting | Mubashir Sajjad"><meta property="og:description" content="One daily record of each trip from departure to arrival. Sample work with invented data.">
+<meta property="og:image" content="assets/img/share.jpg">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Mubashir Sajjad", "jobTitle": "Operations & Fleet Coordinator", "worksFor": {"@type": "Organization", "name": "Shaheen Freight Services"}, "address": {"@type": "PostalAddress", "addressLocality": "Karachi", "addressCountry": "PK"}, "alumniOf": "Shah Abdul Latif University", "email": "mailto:mubashirsajjad@gmail.com", "sameAs": ["https://www.linkedin.com/in/mubashir-sajjad-41b300298/"]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Mubashir Sajjad</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><ul><li><a href="../index.html#about">About</a></li><li><a href="../index.html#experience">Experience</a></li><li><a href="../index.html#selected-projects">Projects</a></li><li><a href="../index.html#skills">Skills</a></li><li><a href="../index.html#development">Development</a></li><li><a href="../index.html#contact">Contact</a></li></ul></nav>
+</div></header>
+<main id="main">
+<div class="phead"><div class="wrap"><p><a href="../index.html#projects">All projects</a></p><h1>Vehicle Movement and Status Reporting</h1><p class="lead">One daily record of each trip from departure to arrival.</p></div></div>
+<div class="wrap"><p class="sample"><strong>Sample work.</strong> All vehicles, drivers, sites, dates and figures are invented. No employer or client data is shown.</p>
+<div class="demo"><div class="filters" data-target="t"><button type="button" data-f="" aria-pressed="true">All trips</button><button type="button" data-f="late" aria-pressed="false">Late only</button><button type="button" class="dl" data-csv="t">Download CSV</button></div><div class="tablewrap"><table id=t><caption>Sample daily movement report, 30 November 2026</caption><thead><tr><th scope="col">Trip</th><th scope="col">Vehicle</th><th scope="col">From</th><th scope="col">To</th><th scope="col">Departed</th><th scope="col">Planned</th><th scope="col">Arrival or ETA</th><th scope="col">Status</th><th scope="col">Remark</th></tr></thead><tbody><tr data-k="ontime"><td data-l="Trip">T-201</td><td data-l="Vehicle">V-04</td><td data-l="From">Depot</td><td data-l="To">Site C</td><td data-l="Departed">05:30</td><td data-l="Planned">09:30</td><td data-l="Arrival or ETA">09:15</td><td data-l="Status"><span class="pill wait">Offloading</span></td><td data-l="Remark">Arrived early</td></tr><tr data-k="ontime"><td data-l="Trip">T-202</td><td data-l="Vehicle">V-03</td><td data-l="From">Depot</td><td data-l="To">Site B</td><td data-l="Departed">06:00</td><td data-l="Planned">11:00</td><td data-l="Arrival or ETA">10:50</td><td data-l="Status"><span class="pill warn">Standby</span></td><td data-l="Remark">Offloading bay occupied</td></tr><tr data-k="ontime"><td data-l="Trip">T-203</td><td data-l="Vehicle">V-01</td><td data-l="From">Depot</td><td data-l="To">Site A</td><td data-l="Departed">07:15</td><td data-l="Planned">14:00</td><td data-l="Arrival or ETA">13:50</td><td data-l="Status"><span class="pill go">In transit</span></td><td data-l="Remark">On schedule</td></tr><tr data-k="ontime"><td data-l="Trip">T-204</td><td data-l="Vehicle">V-05</td><td data-l="From">Site A</td><td data-l="To">Depot</td><td data-l="Departed">07:40</td><td data-l="Planned">14:30</td><td data-l="Arrival or ETA">14:20</td><td data-l="Status"><span class="pill go">In transit</span></td><td data-l="Remark">Return leg</td></tr><tr data-k="late"><td data-l="Trip">T-205</td><td data-l="Vehicle">V-08</td><td data-l="From">Depot</td><td data-l="To">Site D</td><td data-l="Departed">08:00</td><td data-l="Planned">15:00</td><td data-l="Arrival or ETA">17:10 <span class="pill bad">Late</span></td><td data-l="Status"><span class="pill go">In transit</span></td><td data-l="Remark">Road closure; client informed</td></tr><tr data-k="ontime"><td data-l="Trip">T-206</td><td data-l="Vehicle">V-12</td><td data-l="From">Depot</td><td data-l="To">Site C</td><td data-l="Departed">09:10</td><td data-l="Planned">13:10</td><td data-l="Arrival or ETA">13:05</td><td data-l="Status"><span class="pill go">In transit</span></td><td data-l="Remark">On schedule</td></tr></tbody></table></div></div>
+<dl class="facts"><div><dt>Business problem</dt><dd>Updates sent as separate messages are hard to search, compare or hand over to the next shift.</dd></div><div><dt>Objective</dt><dd>Keep one row per trip with times, status and a short remark.</dd></div><div><dt>My contribution</dt><dd>Daily movement reporting is part of my work at SFS, and I logged vehicle status and waybill updates at Sajid Goods Transport. The report below is a new sample with invented trips.</dd></div><div><dt>Tools used</dt><dd>Microsoft Excel for the record, email for sharing.</dd></div><div><dt>Output</dt><dd>A daily movement report that can be filtered and downloaded.</dd></div><div><dt>Practical value</dt><dd>Makes late trips visible and leaves a record to refer back to.</dd></div></dl>
+<h2>Workflow</h2><ol class="flow"><li>Open a row when a vehicle is dispatched.</li><li>Update status and expected arrival as news comes in.</li><li>Add a remark for any delay and who was told.</li><li>Share the day&#x27;s report.</li></ol>
+<p class="actions"><a class="btn" href="../assets/files/Sample_Logistics_Workbook.xlsx" download>Download the sample workbook</a> <a class="btn line" href="documentation-tracker.html">Next: Transport Documentation Tracker</a></p></div>
+</main>
+<footer><div class="wrap"><p>Mubashir Sajjad, Karachi, Pakistan</p><p><a href="mailto:mubashirsajjad@gmail.com">Email</a> <a href="https://www.linkedin.com/in/mubashir-sajjad-41b300298/" rel="noopener" target="_blank">LinkedIn</a> <a href="#main">Back to top</a></p></div></footer>
+<script src="../assets/js/main.js" defer></script>
+</body>
+</html>
